@@ -8,17 +8,30 @@ Author (s) can submit articles electronically round the year. The Editors reserv
 After the final acceptance of the article, based upon the detailed review process and submission of required documents, the article will be published online immediately. However, the assignment of the article of specific issue (see [archive](https://www.ijdcn.latticescipub.com/archive/)) will be taken up by the [editors](https://www.ijdcn.latticescipub.com/editorial-board/) later; and the authors will be intimated accordingly. For theme based special issues, time bound special calls for articles will be announced.
 
 
-Basic Journal Details-
+**Basic Journal Details-**
+
 Website: [www.ijdcn.latticescipub.com](https://www.ijdcn.latticescipub.com/)
+
 ISSN: 2582-760X (Online)
+
 DOI: https://doi.org/10.54105/ijdcn
+
 Publishing Frequency: 06 Issue per year 06 Issue per year (Bi-monthly: February, April, June, August, October and December)
+
 Published By: Lattice Science Publication (LSP)
+
 First Volume/Issue Publishing Year: 2020
+
 Journal Starting Year: 2020
+
 Publication Language: English
+
 Primary Field: Data Communication and Networking
+
 CrossRef: Yes
+
 Guidelines for Authors: https://www.ijdcn.latticescipub.com/instruction-for-authors/
+
 Editorial and Publishing Policies: https://www.ijdcn.latticescipub.com/ethics-policies/
+
 Publisher License under: [CC-BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
